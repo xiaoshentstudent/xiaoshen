@@ -1,4 +1,4 @@
-package com.xiaoshen.yupicturebackend.common;
+package com.xiaoshen.learnproject.common;
 
 import lombok.Data;
 

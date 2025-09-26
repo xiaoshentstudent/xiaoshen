@@ -1,4 +1,4 @@
-package com.xiaoshen.yupicturebackend.exception;
+package com.xiaoshen.learnproject.exception;
 
 /**
  * @Author: xiaoshen

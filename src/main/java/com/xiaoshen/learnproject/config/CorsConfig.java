@@ -1,4 +1,4 @@
-package com.xiaoshen.yupicturebackend.config;
+package com.xiaoshen.learnproject.config;
 
 import org.springframework.context.annotation.Configuration;
 import org.springframework.web.servlet.config.annotation.CorsRegistry;

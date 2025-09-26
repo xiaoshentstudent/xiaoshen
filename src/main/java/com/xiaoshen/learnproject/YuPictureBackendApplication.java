@@ -1,4 +1,4 @@
-package com.xiaoshen.yupicturebackend;
+package com.xiaoshen.learnproject;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

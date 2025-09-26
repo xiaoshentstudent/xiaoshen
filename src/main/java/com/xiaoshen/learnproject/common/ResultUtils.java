@@ -1,7 +1,6 @@
-package com.xiaoshen.yupicturebackend.common;
+package com.xiaoshen.learnproject.common;
 
-import com.xiaoshen.yupicturebackend.common.BaseResponse;
-import com.xiaoshen.yupicturebackend.exception.ErrorCode;
+import com.xiaoshen.learnproject.exception.ErrorCode;
 
 /**
  * @Author: xiaoshen

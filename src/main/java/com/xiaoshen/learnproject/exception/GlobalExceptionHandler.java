@@ -1,7 +1,7 @@
-package com.xiaoshen.yupicturebackend.exception;
+package com.xiaoshen.learnproject.exception;
 
-import com.xiaoshen.yupicturebackend.common.BaseResponse;
-import com.xiaoshen.yupicturebackend.common.ResultUtils;
+import com.xiaoshen.learnproject.common.BaseResponse;
+import com.xiaoshen.learnproject.common.ResultUtils;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;

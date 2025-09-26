@@ -1,6 +1,6 @@
-package com.xiaoshen.yupicturebackend.common;
+package com.xiaoshen.learnproject.common;
 
-import com.xiaoshen.yupicturebackend.exception.ErrorCode;
+import com.xiaoshen.learnproject.exception.ErrorCode;
 import lombok.Data;
 
 import java.io.Serializable;
