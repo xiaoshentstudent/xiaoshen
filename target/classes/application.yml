@@ -1,0 +1,39 @@
+spring:
+  application:
+    name: xiaoshen
+  data:
+    redis:
+      port: 6379
+      host: localhost
+      database: 11
+  session:
+    timeout: 50000
+  datasource:
+    url: jdbc:mysql://localhost:3306/useradmin
+    username: root
+    password: 123456
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  mvc:
+    pathmatch:
+      matching-strategy: ant_path_matcher
+server:
+  port: 8999
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: false
+  global-config:
+    db-config:
+      logic-delete-field: isDelete #??????????
+      logic-delete-value: 1 # ??????????1?
+      logic-not-delete-value: 0 # ??????????0?
+      id-type: auto
+
+
+knife4j:
+  enable: true # ????????
+  production: false # ???????
+  base-package: com.xiaoshen.controller # ??????
+  title: Knife4j API ?? # ????
+  description: Knife4j ?? Swagger ?? # ????
+  version: 1.0.0 # ????
